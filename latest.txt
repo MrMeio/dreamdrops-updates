@@ -1,2 +1,2 @@
-MEQCIETQ5pm6JJK+PGBGq2PFWVzgiuKXrX0ADVV/JuFFzh/zAiBQyOtyHnfQi/qUyMqm8MdSm6HGfRxBl02mHfLlHgi/qQ==
-{"version":"1.0.4","minNative":"1.0.3","url":"https://raw.githubusercontent.com/MrMeio/dreamdrops-updates/main/app-1.0.4.zip","sha256":"1d81cbec7d3e3628736e701eeecddfb89c5358ec51dc11c3a688cdcc3901eed4","note":"App ke andar pehla update","store":""}
+MEUCIQDRYMxLTh0vnTMwf6jn0wgCfbsxB/Tr3nH74B9KEJO6agIgeBF5R/jWZ5ARir+6zqp1jPayaNbT26KIHB7QiBcSGa4=
+{"version":"1.1.0","minNative":"1.1.0","url":"https://raw.githubusercontent.com/MrMeio/dreamdrops-updates/main/app-1.1.0.zip","sha256":"28264dc4539ceea2500a696fa2105e618bafa504e5fa26b830c9236ea0f2d73d","note":"Is baar nayi app lagani hogi","store":"https://github.com/MrMeio/dreamdrops-app/releases/latest"}
