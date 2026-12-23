@@ -1,2 +1,2 @@
-MEUCIQDRYMxLTh0vnTMwf6jn0wgCfbsxB/Tr3nH74B9KEJO6agIgeBF5R/jWZ5ARir+6zqp1jPayaNbT26KIHB7QiBcSGa4=
-{"version":"1.1.0","minNative":"1.1.0","url":"https://raw.githubusercontent.com/MrMeio/dreamdrops-updates/main/app-1.1.0.zip","sha256":"28264dc4539ceea2500a696fa2105e618bafa504e5fa26b830c9236ea0f2d73d","note":"Is baar nayi app lagani hogi","store":"https://github.com/MrMeio/dreamdrops-app/releases/latest"}
+MEUCIQCDMNT3CD698FXV0yD1xB4pS9mbAsm3wzcae8isEreacAIga8j6b6hYTCCCHfwoO3HBM2F53C99fuysxR626GaEHko=
+{"version":"1.1.1","minNative":"1.1.0","url":"https://raw.githubusercontent.com/MrMeio/dreamdrops-updates/main/app-1.1.1.zip","sha256":"5ac8cffc0166f9f112b21c1f133a50cfbcdbbac1967d1da0cf2edebdb3609060","note":"Store ab turant khulega","store":"https://github.com/MrMeio/dreamdrops-app/releases/latest"}
