@@ -1,2 +1,2 @@
-MEYCIQCQs7QAobD+0azRAKi0kpbgsIZzgFFoX8trV/N5/wZC9wIhANHd6WchHnHfmY9rniEVqagIZzJe+Jui7MYBSIY+R8Mk
-{"version":"1.2.0","minNative":"1.1.0","url":"https://raw.githubusercontent.com/MrMeio/dreamdrops-updates/main/app-1.2.0.zip","sha256":"ab261a0ee89ab7469385056d20296fda7b49d8901c907f8defa9125f9e151075","note":"Comment ki report, WhatsApp se dost","store":"https://github.com/MrMeio/dreamdrops-app/releases/latest"}
+MEUCIQCt6euXBPx2jP71BZBLWslSuLu1m2BlWSx6mr9tH9gSyQIgW/Y1cBNFGbEQt6DMI80ArL/NXXnYisnSE4CqSr2vk54=
+{"version":"1.3.0","minNative":"1.1.0","url":"https://raw.githubusercontent.com/MrMeio/dreamdrops-updates/main/app-1.3.0.zip","sha256":"54b6dd523d3ba15e5b42c59441258db5f161c01958ce63bb6a8a9462eecfa581","note":"App jaldi khulti hai, bug theek","store":"https://github.com/MrMeio/dreamdrops-app/releases/latest"}
