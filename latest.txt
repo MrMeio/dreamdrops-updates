@@ -1,2 +1,2 @@
-MEUCIQD+k/hdOwM92QU+yYOK+d4soKciWGYR+asYDkRuimCQgAIgReQpY5QxXE5GCH9kp9NLtbftGUd7lz5zUaeDDsooHz4=
-{"version":"1.3.1","minNative":"1.1.0","url":"https://raw.githubusercontent.com/MrMeio/dreamdrops-updates/main/app-1.3.1.zip","sha256":"8835943aac547b81df66481ea3578442e79f6893c47b67816547fdb5b7ef9841","note":"App jaldi khulti hai, bug theek","store":"https://github.com/MrMeio/dreamdrops-app/releases/latest"}
+MEUCICUho5wtGW+UF+qMwNa8mkoBkM7iZDiBcrzqlDK8T4QiAiEAkhEaQuX9wvutFRAXS/UYWWrJkm/e2aTH/WtyLAfZS1M=
+{"version":"1.3.2","minNative":"1.1.0","url":"https://raw.githubusercontent.com/MrMeio/dreamdrops-updates/main/app-1.3.2.zip","sha256":"36af5030c238d7bcb317e38c2c061374d428bb7d5357d5ee7dbcafcb91afb35c","note":"Chat ab saaf padhi jaati hai, bug theek","store":"https://github.com/MrMeio/dreamdrops-app/releases/latest"}
