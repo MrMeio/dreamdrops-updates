@@ -1,2 +1,2 @@
-MEUCICUho5wtGW+UF+qMwNa8mkoBkM7iZDiBcrzqlDK8T4QiAiEAkhEaQuX9wvutFRAXS/UYWWrJkm/e2aTH/WtyLAfZS1M=
-{"version":"1.3.2","minNative":"1.1.0","url":"https://raw.githubusercontent.com/MrMeio/dreamdrops-updates/main/app-1.3.2.zip","sha256":"36af5030c238d7bcb317e38c2c061374d428bb7d5357d5ee7dbcafcb91afb35c","note":"Chat ab saaf padhi jaati hai, bug theek","store":"https://github.com/MrMeio/dreamdrops-app/releases/latest"}
+MEUCIHZbHfTX4IEPkSry7SR6pWnOgexf78RngVJvE2kDMse+AiEA7KfREkKv6GtO3/VL8CtM1yp/YaM3qstx2q5bLkIzDco=
+{"version":"1.3.3","minNative":"1.1.0","url":"https://raw.githubusercontent.com/MrMeio/dreamdrops-updates/main/app-1.3.3.zip","sha256":"fcbb6f3d895c81c428116e43804b6025c6174f7a9da43ea7323edf66d53da831","note":"Link, vasiyat, capsule aur sticker ke bug theek","store":"https://play.google.com/store/apps/details?id=n.dreamsdrops.app"}
