@@ -1,2 +1,2 @@
-MEUCIHEW3k7llG2y7blpVoobbLhhFbihpuQUwiVPJVLxxX0HAiEA9ZuI473I2/jW8NluM56+JtuWh2SH79S33zXK8fM0gFY=
-{"version":"1.5.0","minNative":"1.1.0","url":"https://raw.githubusercontent.com/MrMeio/dreamdrops-updates/main/app-1.5.0.zip","sha256":"870de194e61a40b9e5ba3bd8e212fc9a01cb8d6ea5a41bf728656112b0cf3c62","note":"Naya: apne poore sapne ka matlab, comment par jawab, bina net bhi chat","store":"https://play.google.com/store/apps/details?id=n.dreamsdrops.app"}
+MEUCIG+CehHmeLE+LjJ/geOj+s4qxw0/Iqv9HdRINhvfkS+QAiEA6pN2ukF1guMmYEWFWJNujj8w0bXA727HXFjImIo3sKU=
+{"version":"1.5.1","minNative":"1.1.0","url":"https://raw.githubusercontent.com/MrMeio/dreamdrops-updates/main/app-1.5.1.zip","sha256":"5a5321ea81ef40fcda324f2e6b8bde5b448f9b0f8a30da6bcfa62ef319f852b1","note":"App ab phone me kam jagah leti hai","store":"https://play.google.com/store/apps/details?id=n.dreamsdrops.app"}
